@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pause_service_label">Spirit pause</string>
+    <string name="pause_service_description">Shows a short pause and a verse before the apps you choose. Spirit only sees which app is open. It cannot read your screen, and nothing leaves your phone.</string>
+    <string name="pause_title">Take a moment</string>
+    <string name="pause_body">Breathe, and talk to God before you go on. He is with you.</string>
+    <string name="pause_reference">%1$s (WEB)</string>
+    <string name="pause_turn_back">Turn back</string>
+    <string name="pause_continue">Continue</string>
+    <string name="pause_continue_in">Continue in %1$d</string>
+
+    <style name="PauseTheme" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

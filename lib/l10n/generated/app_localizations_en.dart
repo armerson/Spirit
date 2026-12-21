@@ -2111,4 +2111,54 @@ class AppLocalizationsEn extends AppLocalizations {
   String notificationDiscreetBody(int days, String message) {
     return 'Day $days of your journey. $message';
   }
+
+  @override
+  String get settingsPause => 'Pause before apps';
+
+  @override
+  String get settingsPauseSubtitle =>
+      'Take a moment before opening apps that tempt you';
+
+  @override
+  String get pauseTitle => 'Pause before apps';
+
+  @override
+  String get pauseIntro =>
+      'When you open an app you choose here, Spirit shows a verse and a short wait. Then you can turn back or continue.';
+
+  @override
+  String get pauseOn => 'The pause is on';
+
+  @override
+  String get pauseOnSubtitle => 'Tap to change it in Android settings';
+
+  @override
+  String get pauseOff => 'The pause is off';
+
+  @override
+  String get pausePermission =>
+      'To notice when an app opens, Spirit needs Android\'s accessibility permission. It only sees which app is open. It cannot read your screen, and nothing leaves your phone.\n\nIn the settings, find Spirit pause and turn it on.';
+
+  @override
+  String get pauseOpenSettings => 'Open accessibility settings';
+
+  @override
+  String get pauseRestricted =>
+      'If Android says the setting is restricted, open the app info, tap the three dots at the top, and choose Allow restricted settings. Then try again.';
+
+  @override
+  String get pauseOpenAppInfo => 'Open app info';
+
+  @override
+  String get pausePreview => 'See the pause screen';
+
+  @override
+  String get pauseChooseApps => 'Choose apps';
+
+  @override
+  String get pauseSearch => 'Search apps';
+
+  @override
+  String get pauseAppsFailed =>
+      'Your apps could not be loaded. Close this page and try again.';
 }

@@ -2404,5 +2404,65 @@
         "type": "String"
       }
     }
+  },
+  "settingsPause": "Pause before apps",
+  "@settingsPause": {
+    "description": "Settings entry title"
+  },
+  "settingsPauseSubtitle": "Take a moment before opening apps that tempt you",
+  "@settingsPauseSubtitle": {
+    "description": "Settings entry subtitle"
+  },
+  "pauseTitle": "Pause before apps",
+  "@pauseTitle": {
+    "description": "Title of the page for choosing apps to pause before"
+  },
+  "pauseIntro": "When you open an app you choose here, Spirit shows a verse and a short wait. Then you can turn back or continue.",
+  "@pauseIntro": {
+    "description": "Explains the pause feature"
+  },
+  "pauseOn": "The pause is on",
+  "@pauseOn": {
+    "description": "Status when the accessibility service is on"
+  },
+  "pauseOnSubtitle": "Tap to change it in Android settings",
+  "@pauseOnSubtitle": {
+    "description": "Status subtitle when on"
+  },
+  "pauseOff": "The pause is off",
+  "@pauseOff": {
+    "description": "Status when the accessibility service is off"
+  },
+  "pausePermission": "To notice when an app opens, Spirit needs Android's accessibility permission. It only sees which app is open. It cannot read your screen, and nothing leaves your phone.\n\nIn the settings, find Spirit pause and turn it on.",
+  "@pausePermission": {
+    "description": "Explains the permission before opening settings"
+  },
+  "pauseOpenSettings": "Open accessibility settings",
+  "@pauseOpenSettings": {
+    "description": "Button"
+  },
+  "pauseRestricted": "If Android says the setting is restricted, open the app info, tap the three dots at the top, and choose Allow restricted settings. Then try again.",
+  "@pauseRestricted": {
+    "description": "Help for apps installed from an APK"
+  },
+  "pauseOpenAppInfo": "Open app info",
+  "@pauseOpenAppInfo": {
+    "description": "Button"
+  },
+  "pausePreview": "See the pause screen",
+  "@pausePreview": {
+    "description": "Button that previews the pause screen"
+  },
+  "pauseChooseApps": "Choose apps",
+  "@pauseChooseApps": {
+    "description": "Heading above the app list"
+  },
+  "pauseSearch": "Search apps",
+  "@pauseSearch": {
+    "description": "Search field hint"
+  },
+  "pauseAppsFailed": "Your apps could not be loaded. Close this page and try again.",
+  "@pauseAppsFailed": {
+    "description": "Error when the app list fails"
   }
 }

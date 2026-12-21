@@ -12,6 +12,8 @@ class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
 
+        PauseChannel(this, flutterEngine.dartExecutor.binaryMessenger)
+
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "android.widget")
             .setMethodCallHandler { call, result ->
                 val manager = AppWidgetManager.getInstance(this)

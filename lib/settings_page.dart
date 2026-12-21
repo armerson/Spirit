@@ -15,6 +15,7 @@ import 'package:quitter/color_scheme_type.dart';
 import 'package:quitter/enjoying_page.dart';
 import 'package:quitter/empty_state.dart';
 import 'package:quitter/habit_provider.dart';
+import 'package:quitter/pause_page.dart';
 import 'package:quitter/settings_provider.dart';
 import 'dart:io';
 import 'package:file_picker/file_picker.dart';
@@ -270,6 +271,15 @@ class _SettingsPageState extends State<SettingsPage> {
           },
         ),
       ),
+      if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android)
+        ListTile(
+          leading: const Icon(Icons.self_improvement),
+          title: Text(l10n.settingsPause),
+          subtitle: Text(l10n.settingsPauseSubtitle),
+          onTap: () => Navigator.of(
+            context,
+          ).push(MaterialPageRoute(builder: (context) => const PausePage())),
+        ),
     ];
   }
 

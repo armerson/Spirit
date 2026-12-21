@@ -3561,6 +3561,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Day {days} of your journey. {message}'**
   String notificationDiscreetBody(int days, String message);
+
+  /// Settings entry title
+  ///
+  /// In en, this message translates to:
+  /// **'Pause before apps'**
+  String get settingsPause;
+
+  /// Settings entry subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Take a moment before opening apps that tempt you'**
+  String get settingsPauseSubtitle;
+
+  /// Title of the page for choosing apps to pause before
+  ///
+  /// In en, this message translates to:
+  /// **'Pause before apps'**
+  String get pauseTitle;
+
+  /// Explains the pause feature
+  ///
+  /// In en, this message translates to:
+  /// **'When you open an app you choose here, Spirit shows a verse and a short wait. Then you can turn back or continue.'**
+  String get pauseIntro;
+
+  /// Status when the accessibility service is on
+  ///
+  /// In en, this message translates to:
+  /// **'The pause is on'**
+  String get pauseOn;
+
+  /// Status subtitle when on
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to change it in Android settings'**
+  String get pauseOnSubtitle;
+
+  /// Status when the accessibility service is off
+  ///
+  /// In en, this message translates to:
+  /// **'The pause is off'**
+  String get pauseOff;
+
+  /// Explains the permission before opening settings
+  ///
+  /// In en, this message translates to:
+  /// **'To notice when an app opens, Spirit needs Android\'s accessibility permission. It only sees which app is open. It cannot read your screen, and nothing leaves your phone.\n\nIn the settings, find Spirit pause and turn it on.'**
+  String get pausePermission;
+
+  /// Button
+  ///
+  /// In en, this message translates to:
+  /// **'Open accessibility settings'**
+  String get pauseOpenSettings;
+
+  /// Help for apps installed from an APK
+  ///
+  /// In en, this message translates to:
+  /// **'If Android says the setting is restricted, open the app info, tap the three dots at the top, and choose Allow restricted settings. Then try again.'**
+  String get pauseRestricted;
+
+  /// Button
+  ///
+  /// In en, this message translates to:
+  /// **'Open app info'**
+  String get pauseOpenAppInfo;
+
+  /// Button that previews the pause screen
+  ///
+  /// In en, this message translates to:
+  /// **'See the pause screen'**
+  String get pausePreview;
+
+  /// Heading above the app list
+  ///
+  /// In en, this message translates to:
+  /// **'Choose apps'**
+  String get pauseChooseApps;
+
+  /// Search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search apps'**
+  String get pauseSearch;
+
+  /// Error when the app list fails
+  ///
+  /// In en, this message translates to:
+  /// **'Your apps could not be loaded. Close this page and try again.'**
+  String get pauseAppsFailed;
 }
 
 class _AppLocalizationsDelegate
