@@ -113,27 +113,31 @@ class QuitCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     if (days != null) ...[
-                      RichText(
-                        text: TextSpan(
-                          style: Theme.of(context).textTheme.headlineSmall
-                              ?.copyWith(fontWeight: FontWeight.bold),
-                          children: [
-                            TextSpan(text: '$days'),
-                            TextSpan(
-                              text:
-                                  AppLocalizations.of(
-                                    context,
-                                  )?.quitCardKeepDays(days) ??
-                                  (days == 1 ? ' day' : ' days'),
-                              style: Theme.of(context).textTheme.bodyLarge
-                                  ?.copyWith(
-                                    color: Theme.of(context)
-                                        .colorScheme
-                                        .onSurface
-                                        .withAlpha(255 ~/ (1 / 0.7)),
-                                  ),
-                            ),
-                          ],
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: RichText(
+                          text: TextSpan(
+                            style: Theme.of(context).textTheme.headlineSmall
+                                ?.copyWith(fontWeight: FontWeight.bold),
+                            children: [
+                              TextSpan(text: '$days'),
+                              TextSpan(
+                                text:
+                                    AppLocalizations.of(
+                                      context,
+                                    )?.quitCardKeepDays(days) ??
+                                    (days == 1 ? ' day' : ' days'),
+                                style: Theme.of(context).textTheme.bodyLarge
+                                    ?.copyWith(
+                                      color: Theme.of(context)
+                                          .colorScheme
+                                          .onSurface
+                                          .withAlpha(255 ~/ (1 / 0.7)),
+                                    ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ] else ...[
