@@ -55,7 +55,8 @@ internal class PauseChannel(private val activity: Activity, messenger: BinaryMes
 
     private fun isEnabled(): Boolean =
         activity.getSystemService(AccessibilityManager::class.java)
-            .getEnabledAccessibilityServiceList(AccessibilityServiceInfo.FEEDBACK_ALL_MASK)
+            ?.getEnabledAccessibilityServiceList(AccessibilityServiceInfo.FEEDBACK_ALL_MASK)
+            .orEmpty()
             .any {
                 val service = it.resolveInfo.serviceInfo
                 service.packageName == activity.packageName &&
